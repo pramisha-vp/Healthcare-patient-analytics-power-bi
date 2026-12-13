@@ -11,7 +11,7 @@ The dashboard provides a consolidated view of healthcare data through interactiv
 
 ### 1. Healthcare Overview
 Provides a high-level summary of healthcare operations through key performance indicators and visualizations.
-
+![Healthcare Overview](healthcare-overview.png)
 - Total Patients: 2,000
 - Total Medical Cost: ₹304M
 - Average Medical Cost: ₹152.17K
