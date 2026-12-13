@@ -11,7 +11,7 @@ The dashboard provides a consolidated view of healthcare data through interactiv
 
 ### 1. Healthcare Overview
 Provides a high-level summary of healthcare operations through key performance indicators and visualizations.
-![Healthcare Overview](healthcare-overview.png)
+![Healthcare Overview](screenshots/healthcare-overview.png)
 - Total Patients: 2,000
 - Total Medical Cost: ₹304M
 - Average Medical Cost: ₹152.17K
@@ -23,7 +23,7 @@ Includes patient distribution by department and patient outcomes.
 
 ### 2. Patient & Clinical Analysis
 Explores patient demographics and clinical characteristics.
-![Patient & Clinical Analysis](clinical-analysis.png)
+![Patient & Clinical Analysis](screenshots/clinical-analysis.png)
 - Patient distribution by gender and age group.
 - Patient distribution across blood groups.
 - Recovery rate comparison by treatment type.
@@ -32,8 +32,7 @@ Explores patient demographics and clinical characteristics.
 
 ### 3. Financial & Insurance Analysis
 Focuses on healthcare expenditure and insurance-related insights.
-![Financial & Insurance Analysis](financial-analysis.png)
-
+![Financial & Insurance Analysis](screenshots/financial-analysis.png)
 - Patient distribution by insurance provider.
 - Insurance claim amount by diagnosis.
 - Medical cost comparison across departments.
@@ -42,7 +41,7 @@ Focuses on healthcare expenditure and insurance-related insights.
 
 ### 4. Time & Trend Analysis
 Analyzes healthcare activities and expenditure over time.
-![Time & Trend Analysis](time-trend-analysis.png)
+![Time & Trend Analysis](screenshots/time-trend-analysis.png)
 - Monthly medical cost trends.
 - Monthly patient admission trends.
 - Year-wise patient admissions.
