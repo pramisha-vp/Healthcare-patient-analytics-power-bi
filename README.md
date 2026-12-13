@@ -23,7 +23,7 @@ Includes patient distribution by department and patient outcomes.
 
 ### 2. Patient & Clinical Analysis
 Explores patient demographics and clinical characteristics.
-
+![Patient & Clinical Analysis](clinical-analysis.png)
 - Patient distribution by gender and age group.
 - Patient distribution across blood groups.
 - Recovery rate comparison by treatment type.
@@ -32,6 +32,7 @@ Explores patient demographics and clinical characteristics.
 
 ### 3. Financial & Insurance Analysis
 Focuses on healthcare expenditure and insurance-related insights.
+![Financial & Insurance Analysis](financial-analysis.png)
 
 - Patient distribution by insurance provider.
 - Insurance claim amount by diagnosis.
@@ -41,7 +42,7 @@ Focuses on healthcare expenditure and insurance-related insights.
 
 ### 4. Time & Trend Analysis
 Analyzes healthcare activities and expenditure over time.
-
+![Time & Trend Analysis](time-trend-analysis.png)
 - Monthly medical cost trends.
 - Monthly patient admission trends.
 - Year-wise patient admissions.
